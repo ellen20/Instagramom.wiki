@@ -27,3 +27,8 @@ As a logged in user:
 - C: I'd like to be able to follow other users.
 - R: I'd like to be able to view my follower's following and followers status.
 - U: I'd like to be able to unfollow the followed users.
+
+# Search
+As a logged in user:
+
+- R: I'd like to be able to search for other users in the search bar by typing user's name.
