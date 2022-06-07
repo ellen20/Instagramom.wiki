@@ -8,23 +8,22 @@
 ## Posts
 As a logged in user:
 
-- C: I'd like to be able to create new post.
-- R: I'd like to be able to view all of my follower's posts and comments.
+- C: I'd like to be able to post a new picture.
+- R: I'd like to be able to view all of my follower's and my own posts.
 - U: I'd like to be able to edit my posts.
 - D: I'd like to be able to delete my posts.
 
 ## Comments
 As a logged in user:
 
-- C: I'd like to be able to leave comments on any post.
-- R: I'd like to be able to view all of comments that I left and followers left.
+- C: I'd like to be able to leave comments on my followers and own posts.
+- R: I'd like to be able to view all comments that I left and followers left.
 - U: I'd like to be able to edit my comments.
 - D: I'd like to be able to delete my comments.
 
 ## Follows
 As a logged in user:
 
-- C: I'd like to be able to create new post.
-- R: I'd like to be able to view all of my follower's posts and comments.
-- U: I'd like to be able to edit my posts.
-- D: I'd like to be able to delete my posts.
+- C: I'd like to be able to follow other users.
+- R: I'd like to be able to view my follower's following and followers status.
+- U: I'd like to be able to unfollow the followed users.
