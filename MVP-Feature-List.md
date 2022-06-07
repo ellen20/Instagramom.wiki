@@ -2,7 +2,7 @@
 
 ## Instagramom
 
-**Instagramom**, a website cloned Instagram that sharing moments for Moms.
+**Instagramom**, a website cloned from Instagram that sharing the moments between Moms.
 
 ### 1. New account creation, log in, log out, and demo login
 * Users can sign up, log in, and log out.
