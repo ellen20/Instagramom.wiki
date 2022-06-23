@@ -8,7 +8,7 @@
 ## Posts
 As a logged in user:
 
-- C: I'd like to be able to post a new picture.
+- C: I'd like to be able to post a new picture or video.
 - R: I'd like to be able to view all of my follower's and my own posts.
 - U: I'd like to be able to edit my posts.
 - D: I'd like to be able to delete my posts.
