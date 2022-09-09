@@ -24,10 +24,8 @@
 * Registered users can edit comments they created.
 * Registered users can delete comments they created.
 
-### 5. Followers
-* Registered users can follow and unfollow other users.
-* Registered users can also followed by other users.
-* Registered users can view a user's followers and followed users.
+### 5. Like/Unlike
+* Registered users can like or unlike any posts they want.
 
 ### 6. Search
 * Registered users can search for other users profile.
