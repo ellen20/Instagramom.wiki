@@ -21,7 +21,7 @@ As a logged in user:
 - U: I'd like to be able to edit my comments.
 - D: I'd like to be able to delete my comments.
 
-## Like/Unlike
+## Likes
 As a logged in user:
 
 - C: I'd like to be able to set like to any post.
